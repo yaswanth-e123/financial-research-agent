@@ -1,0 +1,29 @@
+# ── LangChain Core ─────────────────────────
+langchain==0.2.16
+langchain-core==0.2.38
+langchain-community==0.2.16
+
+# ── Groq (replaces Gemini) ──────────────────
+langchain-groq==0.1.6
+groq==0.5.0
+httpx==0.27.0
+
+# ── LangSmith (monitoring) ──────────────────
+langsmith==0.1.98
+
+# ── LangServe (FastAPI server) ──────────────
+langserve==0.2.3
+fastapi==0.112.0
+uvicorn==0.30.6
+sse-starlette==2.1.3
+
+# ── Streamlit UI ────────────────────────────
+streamlit==1.38.0
+
+# ── Data & Utilities ────────────────────────
+yfinance==0.2.44
+requests==2.32.3
+python-dotenv==1.0.1
+fpdf2==2.7.9
+colorama==0.4.6
+pydantic==1.10.13
